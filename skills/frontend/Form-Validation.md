@@ -1,0 +1,2 @@
+- Use formki for the form
+- Use Zod for the form-validation

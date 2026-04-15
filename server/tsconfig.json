@@ -1,0 +1,38 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "rootDir": "src",
+    "outDir": "dist",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@middlewares": ["./src/middlewares/"],
+      "@controllers": ["./src/controllers/"],
+      "@routes": ["./src/routes"],
+      "@models": ["./src/models"],
+      "@utils": ["./src/utils"],
+      "@types": ["./src/types"],
+      "@configs": ["./src/configs"],
+      "@validators": ["./src/validators"],
+      "@modules": ["./src/modules"],
+      "@repository": ["./src/repository"],
+      "@services": ["./src/services"],
+      "@jobs": ["./src/jobs"]
+    },
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"],
+  "ts-node": {
+    "require": ["tsconfig-paths/register"]
+  }
+}
